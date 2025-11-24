@@ -1,10 +1,12 @@
-# Advanced Time Series Forecasting Project (Package)
+# Advanced Time Series Forecasting — Corrected Package
 
-Contains example code for LSTM forecasting, preprocessing utilities, and a 350-character project summary.
+This package includes:
+- data preprocessing and proper train/val/test splitting for sequences
+- LSTM and Transformer models (PyTorch)
+- training pipeline with evaluation (RMSE, MAE)
+- Optuna hyperparameter tuning example
+- SHAP explainability example (placeholder integration)
+- SARIMA benchmark (statsmodels)
+- detailed report (report.md)
 
-Files:
-- preprocess.py: synthetic data generation + scaling
-- model.py: simple LSTM model (PyTorch)
-- main.py: training loop example
-- summary.txt: 350-character summary of the project
-- requirements.txt: minimal dependencies
+Run `python main.py` to execute a basic training + evaluation workflow.
