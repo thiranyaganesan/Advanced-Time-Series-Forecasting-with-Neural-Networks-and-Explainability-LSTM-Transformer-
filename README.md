@@ -1,2 +1,10 @@
-# Advanced-Time-Series-Forecasting-with-Neural-Networks-and-Explainability-LSTM-Transformer-
-This project involves building and evaluating advanced neural network models (LSTM or Transformer) for multi-step time series forecasting, including preprocessing, tuning, benchmarking with statistical models, and applying explainability methods like SHAP to interpret predictions and model behavior.
+# Advanced Time Series Forecasting Project (Package)
+
+Contains example code for LSTM forecasting, preprocessing utilities, and a 350-character project summary.
+
+Files:
+- preprocess.py: synthetic data generation + scaling
+- model.py: simple LSTM model (PyTorch)
+- main.py: training loop example
+- summary.txt: 350-character summary of the project
+- requirements.txt: minimal dependencies
